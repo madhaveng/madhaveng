@@ -1,6 +1,6 @@
 AI engineer, building [DeepAleph](https://deepaleph.com/). Focused on agents, retrieval and multimodal understanding for documents and video.
 
-[Website](https://deepaleph.com/) · [X](https://x.com/MadhavvEng) · [Discord](https://discord.gg/DVfn4E5TZp) · <img src="https://komarev.com/ghpvc/?username=madhaveng&label=views&color=6b7280&style=flat-square" alt="Profile views" align="absmiddle">
+[Website](https://deepaleph.com/) · [X](https://x.com/MadhavvEng) · [Discord](https://discord.gg/DVfn4E5TZp)
 
 ### Projects
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- DeepAleph mark: gold axis rod with finials, navy calligraphic swoosh, constellation arms, and concentric broken-arc ring. -->
+  <!-- Pure-vector remaster on a 512x512 grid keeping the original vivid brand navy and gold palette. -->
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="480" y2="492">
+      <stop offset="0%" stop-color="#cf9521"/>
+      <stop offset="48%" stop-color="#c68c18"/>
+      <stop offset="100%" stop-color="#bf8511"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="32" y1="12" x2="490" y2="500">
+      <stop offset="0%" stop-color="#0b3667"/>
+      <stop offset="52%" stop-color="#042f60"/>
+      <stop offset="100%" stop-color="#002a5b"/>
+    </linearGradient>
+    <path id="swoosh" d="M 142.9 14.7 C 114.7 76.9 177.2 133.2 220.1 168.8 C 270.5 210.6 345.1 258.7 388.4 321.7 C 422.7 371.6 432.3 451.4 379.5 496.1 C 416.3 429.2 357.1 357.8 308 314.7 C 253.2 266.7 188 223.8 142.9 168.5 C 106.1 123.5 99.1 52.3 142.9 14.7 Z"/>
+    <mask id="swoosh-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <rect width="512" height="512" fill="#fff"/>
+      <use href="#swoosh" fill="#000" stroke="#000" stroke-width="8" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g mask="url(#swoosh-cut)">
+    <line x1="256" y1="43" x2="256" y2="469" stroke="url(#gold)" stroke-width="15"/>
+    <circle cx="256" cy="25" r="18.75" stroke="url(#gold)" stroke-width="11.5"/>
+    <circle cx="256" cy="487" r="18.75" stroke="url(#gold)" stroke-width="11.5"/>
+    <path d="M 47.4 243.2 A 209 209 0 0 1 100.7 116.2 M 153.1 74.1 A 209 209 0 0 1 221.5 49.9 M 290.5 49.9 A 209 209 0 0 1 398.5 103.1" stroke="url(#gold)" stroke-width="14.5" stroke-linecap="round"/>
+    <path d="M 296 137.5 L 325 100.5 M 325 100.5 L 421.5 130.5 M 296 137.5 L 343 185.5 M 421.5 130.5 L 326 284 M 343 185.5 L 311 260 M 343 185.5 L 372.1 210.1 M 128 293.5 L 212 206 M 179 313.5 L 215 210 M 128 293.5 L 179 313.5 M 128 293.5 L 136 383 M 136 383 L 102.5 416.5 M 102.5 416.5 L 193.5 422 M 193.5 422 L 213 378.5 M 213 378.5 L 179 313.5" stroke="url(#gold)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="url(#gold)">
+      <circle cx="421.5" cy="130.5" r="23"/>
+      <circle cx="296" cy="137.5" r="18"/>
+      <circle cx="343" cy="185.5" r="18"/>
+      <circle cx="325" cy="100.5" r="12"/>
+      <circle cx="102.5" cy="416.5" r="21"/>
+      <circle cx="179" cy="313.5" r="19"/>
+      <circle cx="213" cy="378.5" r="19"/>
+      <circle cx="128" cy="293.5" r="12.5"/>
+      <circle cx="193.5" cy="422" r="12"/>
+      <circle cx="136" cy="383" r="12"/>
+    </g>
+  </g>
+  <path d="M 444.6 166 A 209 209 0 0 1 424 380.3 M 374.4 428.2 A 209 209 0 0 1 290.5 462.1 M 221.5 462.1 A 209 209 0 0 1 139.1 429.3 M 88 380.3 A 209 209 0 0 1 47.4 268.8" stroke="url(#blue)" stroke-width="14.5" stroke-linecap="round"/>
+  <use href="#swoosh" fill="url(#blue)"/>
+</svg>

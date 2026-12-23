@@ -73,15 +73,6 @@ function mark(theme, x, y, size) {
 
 // -------------------------------------------------------------- images
 
-function banner(t) {
-  return svg(
-    840, 168, 'Madhav Gupta. Building DeepAleph.',
-    text('serif', 60, -3, 86, 'Madhav Gupta', t.ink) +
-      `<rect x="1" y="116" width="28" height="2.5" rx="1.25" fill="${t.gold}"/>` +
-      text('sans', 18, 42, 123.5, 'Building DeepAleph', t.muted),
-  )
-}
-
 function project(t, { name, idea, how, note, icon }) {
   const W = 840, H = 134 + how.length * 26
   return svg(
@@ -196,7 +187,6 @@ const stats = await load()
 mkdirSync(here('../assets/'), { recursive: true })
 for (const [theme, t] of Object.entries(THEMES)) {
   const images = {
-    banner: banner(t),
     deepaleph: project(t, {
       name: 'DeepAleph', note: 'deepaleph.com', icon: mark(theme, 28, 59, 68),
       idea: 'An engine that treats a library the way an IDE treats a codebase.',

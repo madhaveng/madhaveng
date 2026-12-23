@@ -1,6 +1,4 @@
-<p><a href="https://deepaleph.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Madhav Gupta. Building DeepAleph." width="100%"></picture></a></p>
-
-AI engineer. Focused on agents, retrieval and multimodal understanding for documents and video.
+AI engineer, building [DeepAleph](https://deepaleph.com/). Focused on agents, retrieval and multimodal understanding for documents and video.
 
 [Website](https://deepaleph.com/) · [X](https://x.com/MadhavvEng) · [Discord](https://discord.gg/DVfn4E5TZp) · <img src="https://komarev.com/ghpvc/?username=madhaveng&label=views&color=6b7280&style=flat-square" alt="Profile views" align="absmiddle">
 
